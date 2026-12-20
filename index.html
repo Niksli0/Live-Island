@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="pl">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wyspa – Żywa Wyspa na Androida i Windows</title>
-<meta name="description" content="Wyspa dodaje do Androida i Windowsa elastyczną wyspę na górze ekranu. Darmowa aplikacja.">
+<title>Live Island for Android and Windows</title>
+<meta name="description" content="Live Island puts a flexible island at the top of your Android or Windows screen. Free app.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
 <style>
 *{box-sizing:border-box}
@@ -25,6 +25,13 @@ h2{font-size:40px}
 .b1{background:#7CF0C9;color:#06130F}
 .b2{background:#1B1B24;border:1px solid #34343F}
 .b3{background:#06130F;color:#F4F4F8}
+.wip{display:inline-flex;flex-direction:column;align-items:center;gap:2px;padding:10px 28px;cursor:not-allowed}
+.wip:hover{opacity:1}
+.wip s{text-decoration-thickness:2px}
+.wip small{font-size:13px;font-weight:400}
+.b2.wip{color:#8A8A96}
+.b2.wip small{color:#B4B4C2}
+.b3w{color:#06130F;border:1px dashed #06130F}
 nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:24px 0}
 nav .links{display:flex;flex-wrap:wrap;gap:28px;align-items:center;color:#B4B4C2}
 .logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;display:flex;align-items:center;gap:10px}
@@ -84,8 +91,8 @@ footer{padding:0 0 48px;font-size:14px;color:#A9A9B8;display:flex;flex-wrap:wrap
 <div class="links">
 <a href="#funkcje" data-t="nf"></a><a href="#platformy" data-t="np"></a><a href="#pobierz" data-t="nd"></a><a href="#wsparcie" data-t="ns"></a>
 <div class="lang" role="group" aria-label="Language">
-<button type="button" data-lang="pl" aria-pressed="true">PL</button>
-<button type="button" data-lang="en" aria-pressed="false">EN</button>
+<button type="button" data-lang="pl" aria-pressed="false">PL</button>
+<button type="button" data-lang="en" aria-pressed="true">EN</button>
 </div>
 </div>
 </nav>
@@ -96,8 +103,8 @@ footer{padding:0 0 48px;font-size:14px;color:#A9A9B8;display:flex;flex-wrap:wrap
 <h1 data-t="h1"></h1>
 <p class="lead muted" data-t="lead"></p>
 <div class="row" style="padding-top:8px">
-<a class="btn b1" href="#pobierz" data-t="btnA"></a>
-<a class="btn b2" href="#pobierz" data-t="btnW"></a>
+<a class="btn b1" href="https://github.com/Niksli0/Live-Island" target="_blank" rel="noopener" data-t="btnA"></a>
+<span class="btn b2 wip" aria-disabled="true"><s data-t="btnW"></s><small data-t="wip"></small></span>
 </div>
 </div>
 <div class="phone">
@@ -169,8 +176,8 @@ footer{padding:0 0 48px;font-size:14px;color:#A9A9B8;display:flex;flex-wrap:wrap
 <h2 data-t="cH"></h2>
 <p data-t="cP"></p>
 <div class="row" style="justify-content:center">
-<a class="btn b3" href="#">Google Play</a>
-<a class="btn b3" href="#" data-t="cExe"></a>
+<a class="btn b3" href="https://github.com/Niksli0/Live-Island" target="_blank" rel="noopener" data-t="btnA"></a>
+<span class="btn b3w wip" aria-disabled="true"><s data-t="cExe"></s><small data-t="wip"></small></span>
 </div>
 </section>
 
@@ -209,7 +216,7 @@ cH:'Zamień górę ekranu w centrum dowodzenia',
 cP:'Pobierz Wyspę na telefon z Androidem lub komputer z Windowsem. Aplikacja jest całkowicie darmowa.',
 cExe:'Pobierz .exe dla Windows',
 sH:'Wesprzyj twórcę', sP:'Aplikacja jest darmowa. Jeśli Ci się podoba, możesz wesprzeć jej rozwój dowolną kwotą.',
-sB1:'Wesprzyj jednorazowo', sB2:'Wspieraj co miesiąc',
+wip:'W trakcie prac', sB1:'Wesprzyj jednorazowo', sB2:'Wspieraj co miesiąc',
 foot:'© 2026 Wyspa', by:'Twórca: Niksli'
 },
 en: {
@@ -233,7 +240,7 @@ cH:'Turn the top of your screen into a command center',
 cP:'Get Live Island for your Android phone or Windows PC. The app is completely free.',
 cExe:'Download .exe for Windows',
 sH:'Support the creator', sP:'The app is free. If you like it, you can support its development with any amount.',
-sB1:'Donate once', sB2:'Support monthly',
+wip:'Work in progress', sB1:'Donate once', sB2:'Support monthly',
 foot:'© 2026 Live Island', by:'Created by Niksli'
 }};
 var EX = {
@@ -242,7 +249,7 @@ timer:{k:2,bar:'36%',ic:'M12 6v6l4 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z',col:'
 call:{k:3,bar:null,ic:'M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z',col:'#6BDB92'},
 msg:{k:4,bar:null,ic:'M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z',col:'#6FA3FF'}
 };
-var lang = (navigator.language || '').toLowerCase().indexOf('pl') === 0 ? 'pl' : 'en';
+var lang = 'en';
 try { var saved = localStorage.getItem('lang'); if (saved === 'pl' || saved === 'en') lang = saved; } catch (e) {}
 var dev = 'phone', ex = 'music';
 function $$(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
