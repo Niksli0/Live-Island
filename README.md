@@ -54,7 +54,7 @@ It works on both **Android phones** and **Windows computers**, so you get the sa
 
 #### Windows
 
-The Windows version is still in development. Watch this repository (Watch › Custom › Releases) to get a notification when it is published.
+The Windows version is currently in production.
 
 ### Permissions
 
@@ -152,7 +152,7 @@ Działa na **telefonach z Androidem** i **komputerach z Windowsem**, więc na ka
 
 #### Windows
 
-Wersja na Windows jest jeszcze w przygotowaniu. Obserwuj to repozytorium (Watch › Custom › Releases), a dostaniesz powiadomienie po jej publikacji.
+Wersja na Windows jest w trakcie produkcji.
 
 ### Uprawnienia
 
