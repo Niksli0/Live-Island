@@ -40,8 +40,8 @@ It works on both **Android phones** and **Windows computers**, so you get the sa
 
 | Platform | Status | Where to get it |
 | --- | --- | --- |
-| Android | Available | See the [Releases](../../releases) page of this repository |
-| Windows | Work in progress | Coming soon |
+| Android | Available | `.apk` on the [Releases](../../releases) page of this repository |
+| Windows | Available | `.exe` on the [Releases](../../releases) page of this repository |
 
 ### Installation
 
@@ -54,7 +54,10 @@ It works on both **Android phones** and **Windows computers**, so you get the sa
 
 #### Windows
 
-The Windows version is currently in production.
+1. Open the [Releases](../../releases) page and download the latest `.exe` file.
+2. Run the downloaded file.
+3. If Windows SmartScreen shows a warning, the file is simply not code-signed yet. Make sure you downloaded it from this repository, then choose **More info › Run anyway**.
+4. Live Island appears at the top center of your screen.
 
 ### Permissions
 
@@ -82,7 +85,7 @@ Yes. You can pick the colors, size and position of the island.
 ### Roadmap
 
 - [x] Android version
-- [ ] Windows version
+- [x] Windows version
 - [ ] More island styles and themes
 - [ ] More supported apps and events
 - [ ] Release in app stores
@@ -138,8 +141,8 @@ Działa na **telefonach z Androidem** i **komputerach z Windowsem**, więc na ka
 
 | Platforma | Status | Gdzie pobrać |
 | --- | --- | --- |
-| Android | Dostępna | Zakładka [Releases](../../releases) tego repozytorium |
-| Windows | W trakcie prac | Wkrótce |
+| Android | Dostępna | Plik `.apk` w zakładce [Releases](../../releases) tego repozytorium |
+| Windows | Dostępna | Plik `.exe` w zakładce [Releases](../../releases) tego repozytorium |
 
 ### Instalacja
 
@@ -152,7 +155,10 @@ Działa na **telefonach z Androidem** i **komputerach z Windowsem**, więc na ka
 
 #### Windows
 
-Wersja na Windows jest w trakcie produkcji.
+1. Wejdź w zakładkę [Releases](../../releases) i pobierz najnowszy plik `.exe`.
+2. Uruchom pobrany plik.
+3. Jeśli Windows SmartScreen pokaże ostrzeżenie, to dlatego, że plik nie ma jeszcze podpisu cyfrowego. Upewnij się, że pobrałeś go z tego repozytorium, i wybierz **Więcej informacji › Uruchom mimo to**.
+4. Live Island pojawi się na środku górnej krawędzi ekranu.
 
 ### Uprawnienia
 
@@ -180,7 +186,7 @@ Tak, możesz wybrać kolory, rozmiar i położenie wyspy.
 ### Plany rozwoju
 
 - [x] Wersja na Androida
-- [ ] Wersja na Windows
+- [x] Wersja na Windows
 - [ ] Więcej stylów i motywów wyspy
 - [ ] Obsługa większej liczby aplikacji i zdarzeń
 - [ ] Publikacja w sklepach z aplikacjami
