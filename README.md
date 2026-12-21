@@ -36,6 +36,12 @@ It works on both **Android phones** and **Windows computers**, so you get the sa
 | **Android** | The island floats above other apps and reacts to system notifications. It needs permission to display over other apps. |
 | **Windows** | The island sits at the top center of your desktop and shows music, timers and notifications from your computer. |
 
+### Screenshots
+
+**Windows:** the island with and without liquid glass, and in its collapsed state.
+
+![Live Island on Windows: with liquid glass, without liquid glass and collapsed](images/windows-comparison.jpg)
+
 ### Download
 
 | Platform | Status | Where to get it |
@@ -136,6 +142,12 @@ Działa na **telefonach z Androidem** i **komputerach z Windowsem**, więc na ka
 | --- | --- |
 | **Android** | Wyspa działa nad innymi aplikacjami i reaguje na powiadomienia systemowe. Wymaga zgody na wyświetlanie nad aplikacjami. |
 | **Windows** | Wyspa wisi na środku górnej krawędzi pulpitu i pokazuje muzykę, timery oraz powiadomienia z komputera. |
+
+### Zrzuty ekranu
+
+**Windows:** wyspa z efektem liquid glass i bez niego oraz w stanie zwiniętym.
+
+![Live Island na Windows: z liquid glass, bez liquid glass i zwinięta](images/windows-comparison.jpg)
 
 ### Pobieranie
 
