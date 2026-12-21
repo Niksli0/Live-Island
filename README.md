@@ -42,6 +42,10 @@ It works on both **Android phones** and **Windows computers**, so you get the sa
 
 ![Live Island on Windows: with liquid glass, without liquid glass and collapsed](images/windows-comparison.jpg)
 
+**Android:** the same three states on a phone.
+
+![Live Island on Android: with liquid glass, without liquid glass and collapsed](images/android-comparison.jpg)
+
 ### Download
 
 | Platform | Status | Where to get it |
@@ -148,6 +152,10 @@ Działa na **telefonach z Androidem** i **komputerach z Windowsem**, więc na ka
 **Windows:** wyspa z efektem liquid glass i bez niego oraz w stanie zwiniętym.
 
 ![Live Island na Windows: z liquid glass, bez liquid glass i zwinięta](images/windows-comparison.jpg)
+
+**Android:** te same trzy stany na telefonie.
+
+![Live Island na Androidzie: z liquid glass, bez liquid glass i zwinięta](images/android-comparison.jpg)
 
 ### Pobieranie
 
